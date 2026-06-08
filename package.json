@@ -1,0 +1,15 @@
+{
+  "name": "navlin-generous-model",
+  "version": "1.0.0",
+  "description": "GENEROUS Revenue Impact Model — NAVLIN by EVERSANA",
+  "private": true,
+  "scripts": {
+    "start": "npx serve -s . -l ${PORT:-3000}"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
